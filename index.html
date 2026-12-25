@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Landing Page Sistem Informasi Akademik</title>
+  <meta name="description" content="Sistem Informasi Akademik — pusat informasi akademik yang terpusat, terstruktur, dan mudah diakses. Jelajahi jadwal, mata kuliah, pengumuman, dan kalender akademik dalam satu platform digital.">
+  <link rel="canonical" href="index.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sistem Informasi Akademik — Informasi Terpusat &amp; Mudah Diakses">
+  <meta property="og:description" content="Jadwal, mata kuliah, pengumuman, dan kalender akademik dalam satu platform digital yang rapi, cepat, dan dapat diakses dari perangkat apa pun.">
+  <meta property="og:url" content="index.html">
+  <meta property="og:locale" content="id_ID">
+
+  <meta name="theme-color" content="#18265a">
+
+  <!-- Performance: preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+  <!-- Fonts: Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header id="siteHeader" class="site-header">
+    <nav id="siteNav" class="navbar navbar-expand-lg" aria-label="Navigasi utama">
+      <div class="container">
+        <a class="navbar-brand" href="#beranda" aria-label="Beranda Sistem Informasi Akademik">
+          <span class="brand-mark" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+          <span class="brand-text">
+            <strong>Sistem Informasi Akademik</strong>
+            <small>Digital Kampus</small>
+          </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Buka menu navigasi">
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 pt-2 pt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+            <li class="nav-item"><a class="nav-link" href="#fitur">Fitur</a></li>
+            <li class="nav-item"><a class="nav-link" href="#informasi">Informasi</a></li>
+            <li class="nav-item"><a class="nav-link" href="#alur">Alur</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+          </ul>
+          <a href="#cta" class="btn btn-accent nav-cta ms-lg-3 mb-3 mb-lg-0">Mulai Sekarang</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="konten">
+
+    <!-- ============================================================
+         HERO (Beranda)
+         ============================================================ -->
+    <section id="beranda" class="hero" aria-labelledby="hero-title">
+      <div class="hero-blob one" aria-hidden="true"></div>
+      <div class="hero-blob two" aria-hidden="true"></div>
+      <div class="hero-blob three" aria-hidden="true"></div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="hero-badge"><i class="bi bi-broadcast" aria-hidden="true"></i> Sistem Informasi Akademik</span>
+            <h1 id="hero-title">Informasi Akademik, <span class="text-accent-gradient">Terpusat</span> dan Mudah Diakses</h1>
+            <p class="hero-sub">
+              Jadwal, nilai, mata kuliah, pengumuman, dan kalender akademik kini tersedia dalam satu
+              platform digital — rapi, cepat, dan dapat diakses kapan saja dari perangkat apa pun.
+            </p>
+            <div class="hero-actions">
+              <a href="#tentang" class="btn btn-brand btn-xl">Pelajari Sistem</a>
+              <a href="#fitur" class="btn btn-ghost-light btn-xl">Lihat Fitur</a>
+            </div>
+            <div class="hero-trust">
+              <span><i class="bi bi-check2-circle" aria-hidden="true"></i>Akses mudah</span>
+              <span><i class="bi bi-check2-circle" aria-hidden="true"></i>Responsif</span>
+              <span><i class="bi bi-check2-circle" aria-hidden="true"></i>Informasi terstruktur</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-visual">
+
+              <!-- Dashboard mock card -->
+              <div class="app-window" role="img" aria-label="Contoh tampilan dashboard Sistem Informasi Akademik yang menampilkan IPK 3,78, kehadiran 92%, jadwal hari ini, dan pengumuman.">
+                <div class="app-titlebar" aria-hidden="true">
+                  <span class="dot r"></span>
+                  <span class="dot y"></span>
+                  <span class="dot g"></span>
+                  <span class="app-url"><i class="bi bi-lock-fill"></i> siakademik.demo</span>
+                  <i class="bi bi-three-dots menu-dots"></i>
+                </div>
+
+                <div class="app-body">
+                  <div class="app-greeting">
+                    <span class="avatar" aria-hidden="true">AP</span>
+                    <div>
+                      <p class="app-hello mb-0">Halo, Andi Pratama!</p>
+                      <span class="app-role">Mahasiswa · Semester 5</span>
+                    </div>
+                    <span class="app-bell" aria-hidden="true"><i class="bi bi-bell"></i></span>
+                  </div>
+
+                  <div class="app-stats">
+                    <div class="row align-items-center g-3">
+                      <div class="col-5 text-center">
+                        <div class="ring-wrap">
+                          <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+                            <defs>
+                              <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#4057d6"/>
+                                <stop offset="100%" stop-color="#f2a93b"/>
+                              </linearGradient>
+                            </defs>
+                            <circle class="ring-track" cx="60" cy="60" r="50"></circle>
+                            <circle class="ring-progress" cx="60" cy="60" r="50"></circle>
+                          </svg>
+                          <div class="ring-text">
+                            <strong>3.78</strong>
+                            <span>IPK</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-7">
+                        <div class="stat-mini">
+                          <span class="label">Kehadiran <b>92%</b></span>
+                          <div class="progress" role="presentation">
+                            <div class="progress-bar" style="width: 92%"></div>
+                          </div>
+                        </div>
+                        <div class="stat-mini">
+                          <span class="label">SKS ditempuh <b>112</b></span>
+                          <div class="progress" role="presentation">
+                            <div class="progress-bar" style="width: 78%"></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="schedule-head">
+                    Jadwal Hari Ini
+                    <span>3 jadwal</span>
+                  </div>
+                  <ul class="schedule-list">
+                    <li>
+                      <span class="time">07:30<small>– 09:30</small></span>
+                      <span class="cname">Basis Data</span>
+                      <span class="tag chip-tag tag-now">Sekarang</span>
+                    </li>
+                    <li>
+                      <span class="time">10:00<small>– 11:40</small></span>
+                      <span class="cname">Algoritma &amp; Struktur Data</span>
+                      <span class="tag chip-tag tag-soft">R. 202</span>
+                    </li>
+                    <li>
+                      <span class="time">13:00<small>– 15:30</small></span>
+                      <span class="cname">Pemrograman Web</span>
+                      <span class="tag chip-tag tag-soft">Lab 3</span>
+                    </li>
+                  </ul>
+
+                  <div class="app-announcement">
+                    <i class="bi bi-megaphone" aria-hidden="true"></i>
+                    <span>Pengumuman: Jadwal UTS Semester Gasal 2026/2027 telah diterbitkan.</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating chips -->
+              <div class="hero-chip left" aria-hidden="true">
+                <span class="ic a"><i class="bi bi-clock-history"></i></span>
+                <span><strong>Akses 24/7</strong><small>Dari perangkat apa pun</small></span>
+              </div>
+              <div class="hero-chip right" aria-hidden="true">
+                <span class="ic b"><i class="bi bi-folder2-open"></i></span>
+                <span><strong>Data Terpusat</strong><small>Dari satu sumber</small></span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="mouse"></span>
+        Scroll
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TENTANG SISTEM
+         ============================================================ -->
+    <section id="tentang" class="section" aria-labelledby="tentang-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="eyebrow">Tentang Sistem</span>
+            <h2 id="tentang-title" class="mt-3 mb-3">Satu sistem untuk seluruh informasi akademik</h2>
+            <p class="text-muted mb-2">
+              Sistem Informasi Akademik (SIA) adalah platform digital yang memusatkan seluruh
+              informasi akademik dalam satu sumber terpercaya. Mahasiswa, dosen, hingga calon
+              mahasiswa dapat menemukan apa yang mereka butuhkan tanpa harus mencari ke banyak
+              tempat.
+            </p>
+            <p class="text-muted">
+              Informasi disusun secara terstruktur, mudah dibaca, dan diperbarui secara berkala
+              agar setiap pengambilan keputusan akademik selalu didukung data yang tepat.
+            </p>
+
+            <ul class="about-bullets">
+              <li>
+                <span class="check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                <div>
+                  <strong>Informasi terpusat</strong>
+                  <p>Semua informasi akademik tersedia dalam satu sistem yang mudah dijelajahi.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                <div>
+                  <strong>Tampilan jelas dan modern</strong>
+                  <p>Antarmuka bersih dengan hierarki informasi yang nyaman untuk semua kalangan.</p>
+                </div>
+              </li>
+              <li>
+                <span class="check" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                <div>
+                  <strong>Diperbarui secara berkala</strong>
+                  <p>Informasi mengikuti agenda akademik sehingga selalu sesuai dengan kondisi terkini.</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="stat-line" role="status">
+              <strong>5.240+</strong>
+              <span>akses informasi akademik per bulan <i>(data demonstrasi)</i></span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="about-visual">
+              <div class="card-soft info-panel">
+                <div class="panel-head">
+                  <h4>Ringkasan Informasi Akademik</h4>
+                  <span>Live</span>
+                </div>
+                <div class="info-row">
+                  <div>
+                    <div class="row-label"><span>Mahasiswa aktif</span><b>1.240</b></div>
+                    <div class="progress" role="presentation"><div class="progress-bar" style="width: 86%"></div></div>
+                  </div>
+                  <div>
+                    <div class="row-label"><span>Dosen &amp; staf</span><b>86</b></div>
+                    <div class="progress" role="presentation"><div class="progress-bar" style="width: 62%"></div></div>
+                  </div>
+                  <div>
+                    <div class="row-label"><span>Mata kuliah aktif</span><b>132</b></div>
+                    <div class="progress" role="presentation"><div class="progress-bar" style="width: 74%"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mini-panel" aria-hidden="true">
+                <span class="m-label">IPK Rata-rata</span>
+                <span class="m-value">3,42</span>
+                <div class="m-bars">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+
+              <div class="info-chip" aria-hidden="true">
+                <i class="bi bi-arrow-repeat"></i>
+                <span>Diperbarui 5 menit lalu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FITUR UTAMA
+         ============================================================ -->
+    <section id="fitur" class="section section-white" aria-labelledby="fitur-title">
+      <div class="container">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow">Fitur Utama</span>
+          <h2 id="fitur-title">Fitur yang memudahkan informasi akademik</h2>
+          <p class="lead">
+            Enam fitur inti yang menghadirkan informasi akademik secara lengkap dan terstruktur
+            dalam satu pengalaman yang sederhana.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="feature-card reveal">
+              <span class="icon-tile var-a" aria-hidden="true"><i class="bi bi-journal-check"></i></span>
+              <h3>Informasi Akademik</h3>
+              <p>Profil akademik, status kehadiran, dan ringkasan perkembangan studi tersaji rapi dalam satu halaman.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="feature-card reveal" style="--reveal-delay:.08s">
+              <span class="icon-tile var-b" aria-hidden="true"><i class="bi bi-calendar-week"></i></span>
+              <h3>Jadwal Akademik</h3>
+              <p>Jadwal perkuliahan dan agenda penting tampil jelas lengkap dengan waktu, ruang, dan mata kuliah.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="feature-card reveal" style="--reveal-delay:.16s">
+              <span class="icon-tile var-c" aria-hidden="true"><i class="bi bi-book"></i></span>
+              <h3>Informasi Mata Kuliah</h3>
+              <p>Daftar mata kuliah lengkap dengan jumlah SKS agar perencanaan studi lebih mudah dipantau.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="feature-card reveal">
+              <span class="icon-tile var-c" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
+              <h3>Data Akademik</h3>
+              <p>Ringkasan data akademik disajikan secara visual dan mudah dipahami untuk semua pengguna.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="feature-card reveal" style="--reveal-delay:.08s">
+              <span class="icon-tile var-a" aria-hidden="true"><i class="bi bi-megaphone"></i></span>
+              <h3>Pengumuman</h3>
+              <p>Setiap pengumuman resmi akademik disampaikan langsung di sistem hingga mudah dijangkau semua pihak.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="feature-card reveal" style="--reveal-delay:.16s">
+              <span class="icon-tile var-b" aria-hidden="true"><i class="bi bi-calendar-event"></i></span>
+              <h3>Kalender Akademik</h3>
+              <p>Kalender akademik lengkap dengan tanggal penting: registrasi, perkuliahan, hingga ujian.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MANFAAT SISTEM
+         ============================================================ -->
+    <section id="manfaat" class="section section-tint" aria-labelledby="manfaat-title">
+      <div class="container">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow">Manfaat Sistem</span>
+          <h2 id="manfaat-title">Kenapa informasi akademik lebih baik di sini?</h2>
+          <p class="lead">
+            Tidak sekadar menampilkan informasi — sistem ini dirancang agar setiap orang mendapat
+            informasi yang benar dengan cara paling efisien.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="benefit-card reveal">
+              <span class="b-ic" aria-hidden="true"><i class="bi bi-universal-access"></i></span>
+              <div>
+                <h3>Akses informasi mudah</h3>
+                <p>Setiap informasi dapat diakses dari satu tempat tanpa perlu berpindah-pindah sumber.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="benefit-card reveal" style="--reveal-delay:.08s">
+              <span class="b-ic" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+              <div>
+                <h3>Informasi terstruktur</h3>
+                <p>Kategori dan tata letak yang rapi memudahkan siapa pun menemukan informasi yang dicari.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="benefit-card reveal" style="--reveal-delay:.16s">
+              <span class="b-ic" aria-hidden="true"><i class="bi bi-stopwatch"></i></span>
+              <div>
+                <h3>Hemat waktu pencarian</h3>
+                <p>Informasi penting dapat ditemukan dalam hitungan detik, bukan berjam-jam menjelajahi dokumen.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="benefit-card reveal">
+              <span class="b-ic" aria-hidden="true"><i class="bi bi-send-check"></i></span>
+              <div>
+                <h3>Penyampaian yang efisien</h3>
+                <p>Pengumuman dan pembaruan disampaikan langsung melalui sistem, menjangkau semua pihak sekaligus.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="benefit-card reveal" style="--reveal-delay:.08s">
+              <span class="b-ic" aria-hidden="true"><i class="bi bi-eye"></i></span>
+              <div>
+                <h3>Mendukung transparansi</h3>
+                <p>Informasi yang terbuka dan konsisten membuat setiap proses akademik lebih akuntabel.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="benefit-card reveal" style="--reveal-delay:.16s">
+              <span class="b-ic" aria-hidden="true"><i class="bi bi-phone"></i></span>
+              <div>
+                <h3>Pengalaman digital lebih baik</h3>
+                <p>Tampilan modern dan responsif membuat akses informasi terasa cepat dan menyenangkan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         INFORMASI AKADEMIK (demo data)
+         ============================================================ -->
+    <section id="informasi" class="section" aria-labelledby="informasi-title">
+      <div class="container">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow">Informasi Akademik</span>
+          <h2 id="informasi-title">Contoh informasi yang tersedia</h2>
+          <p class="lead">
+            Sekilas gambaran isi sistem untuk Semester Gasal 2026/2027.
+          </p>
+          <span class="data-note mt-3"><i class="bi bi-info-circle" aria-hidden="true"></i> Seluruh data di bawah bersifat demonstrasi</span>
+        </div>
+
+        <div class="row g-4">
+          <!-- Timeline -->
+          <div class="col-lg-6">
+            <div class="card-soft info-card reveal">
+              <div class="card-title"><i class="bi bi-calendar-range" aria-hidden="true"></i> Jadwal Akademik</div>
+              <p class="card-sub">Agenda penting Semester Gasal 2026/2027</p>
+              <div class="timeline">
+                <div class="tl-item">
+                  <span class="tl-dot" aria-hidden="true"></span>
+                  <span class="tl-date">3 – 7 Agustus 2026</span>
+                  <h4>Registrasi Akademik</h4>
+                  <p>Periode registrasi dan pengisian rencana studi untuk seluruh mahasiswa aktif.</p>
+                </div>
+                <div class="tl-item">
+                  <span class="tl-dot" aria-hidden="true"></span>
+                  <span class="tl-date">10 Agustus 2026</span>
+                  <h4>Awal Perkuliahan</h4>
+                  <p>Proses perkuliahan semester dimulai sesuai jadwal yang telah ditetapkan.</p>
+                </div>
+                <div class="tl-item">
+                  <span class="tl-dot" aria-hidden="true"></span>
+                  <span class="tl-date">5 – 16 Oktober 2026</span>
+                  <h4>Ujian Tengah Semester</h4>
+                  <p>Evaluasi tengah semester berlangsung sesuai kalender akademik yang berlaku.</p>
+                </div>
+                <div class="tl-item">
+                  <span class="tl-dot" aria-hidden="true"></span>
+                  <span class="tl-date">14 – 25 Desember 2026</span>
+                  <h4>Ujian Akhir Semester</h4>
+                  <p>Ujian akhir semester menutup rangkaian akademik Semester Gasal 2026/2027.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right stack -->
+          <div class="col-lg-6">
+            <div class="row g-4">
+              <!-- Pengumuman -->
+              <div class="col-12">
+                <div class="card-soft info-card reveal">
+                  <div class="card-title"><i class="bi bi-megaphone" aria-hidden="true"></i> Pengumuman Terbaru</div>
+                  <p class="card-sub">Informasi resmi yang disampaikan melalui sistem</p>
+                  <ul class="announce-list">
+                    <li>
+                      <span class="a-ic" aria-hidden="true"><i class="bi bi-megaphone-fill"></i></span>
+                      <div class="a-txt is-new">
+                        <strong>Jadwal lengkap Semester Gasal 2026/2027 telah diterbitkan</strong>
+                        <small><i class="bi bi-clock" aria-hidden="true"></i> Hari ini</small>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="a-ic" aria-hidden="true"><i class="bi bi-journal-text"></i></span>
+                      <div class="a-txt">
+                        <strong>Panduan Registrasi Akademik untuk mahasiswa baru</strong>
+                        <small><i class="bi bi-clock" aria-hidden="true"></i> 2 hari lalu</small>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="a-ic" aria-hidden="true"><i class="bi bi-cash-coin"></i></span>
+                      <div class="a-txt">
+                        <strong>Info keringanan UKT dibuka hingga 20 Juli 2026</strong>
+                        <small><i class="bi bi-clock" aria-hidden="true"></i> 5 hari lalu</small>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Mata Kuliah + Kalender -->
+              <div class="col-md-6">
+                <div class="card-soft info-card reveal" style="--reveal-delay:.06s">
+                  <div class="card-title"><i class="bi bi-book-half" aria-hidden="true"></i> Mata Kuliah</div>
+                  <p class="card-sub">Paling sering diakses</p>
+                  <ul class="course-list">
+                    <li>
+                      <span class="c-ic" aria-hidden="true"><i class="bi bi-database"></i></span>
+                      <span class="c-name">Basis Data <span class="c-meta">· 3 SKS</span></span>
+                      <span class="chip-tag tag-soft">Sisfo 3A</span>
+                    </li>
+                    <li>
+                      <span class="c-ic" aria-hidden="true"><i class="bi bi-kanban"></i></span>
+                      <span class="c-name">Algoritma &amp; Struktur Data <span class="c-meta">· 3 SKS</span></span>
+                      <span class="chip-tag tag-soft">Sisfo 3A</span>
+                    </li>
+                    <li>
+                      <span class="c-ic" aria-hidden="true"><i class="bi bi-code-slash"></i></span>
+                      <span class="c-name">Pemrograman Web <span class="c-meta">· 3 SKS</span></span>
+                      <span class="chip-tag tag-soft">Sisfo 5A</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card-soft info-card reveal" style="--reveal-delay:.12s">
+                  <div class="card-title"><i class="bi bi-calendar3" aria-hidden="true"></i> Agenda Terdekat</div>
+                  <p class="card-sub">Kalender akademik</p>
+                  <ul class="agenda-list">
+                    <li>
+                      <span class="a-date" aria-hidden="true"><b>01</b><small>Jul</small></span>
+                      <span class="a-txt">Hari bebas administrasi fee registrasi</span>
+                    </li>
+                    <li>
+                      <span class="a-date" aria-hidden="true"><b>03</b><small>Agu</small></span>
+                      <span class="a-txt">Aktivasi akun mahasiswa baru</span>
+                    </li>
+                    <li>
+                      <span class="a-date" aria-hidden="true"><b>10</b><small>Agu</small></span>
+                      <span class="a-txt">Awal perkuliahan dan kuliah perdana</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ALUR PENGGUNAAN
+         ============================================================ -->
+    <section id="alur" class="section section-white" aria-labelledby="alur-title">
+      <div class="container">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow">Alur Penggunaan</span>
+          <h2 id="alur-title">Empat langkah menuju informasi yang tepat</h2>
+          <p class="lead">
+            Sederhana dan langsung — tidak perlu proses rumit untuk mendapatkan informasi
+            akademik yang dibutuhkan.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 position-relative">
+            <div class="step-card reveal">
+              <span class="step-num"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i>01</span>
+              <h3>Akses Sistem</h3>
+              <p>Buka sistem melalui browser di komputer atau ponsel — tanpa instalasi tambahan.</p>
+            </div>
+            <i class="bi bi-arrow-right step-arrow" aria-hidden="true"></i>
+          </div>
+          <div class="col-md-6 col-lg-3 position-relative">
+            <div class="step-card reveal" style="--reveal-delay:.1s">
+              <span class="step-num"><i class="bi bi-grid-1x2" aria-hidden="true"></i>02</span>
+              <h3>Pilih Informasi</h3>
+              <p>Tentukan menu yang dibutuhkan: jadwal, mata kuliah, pengumuman, atau kalender.</p>
+            </div>
+            <i class="bi bi-arrow-right step-arrow" aria-hidden="true"></i>
+          </div>
+          <div class="col-md-6 col-lg-3 position-relative">
+            <div class="step-card reveal" style="--reveal-delay:.2s">
+              <span class="step-num"><i class="bi bi-eye" aria-hidden="true"></i>03</span>
+              <h3>Baca Informasi</h3>
+              <p>Informasi tampil lengkap, terstruktur, dan mudah dipahami sesuai kebutuhan Anda.</p>
+            </div>
+            <i class="bi bi-arrow-right step-arrow" aria-hidden="true"></i>
+          </div>
+          <div class="col-md-6 col-lg-3 position-relative">
+            <div class="step-card reveal" style="--reveal-delay:.3s">
+              <span class="step-num"><i class="bi bi-check2-circle" aria-hidden="true"></i>04</span>
+              <h3>Dapatkan Informasi</h3>
+              <p>Informasi siap digunakan dan selalu diperbarui secara berkala oleh bagian akademik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         KEUNGGULAN
+         ============================================================ -->
+    <section id="keunggulan" class="section section-tint" aria-labelledby="keunggulan-title">
+      <div class="container">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow">Keunggulan</span>
+          <h2 id="keunggulan-title">Desain yang dibuat untuk pengalaman terbaik</h2>
+          <p class="lead">
+            Di balik tampilan yang bersih, terdapat sistem yang dirancang agar informasi tetap
+            mudah diakses dalam kondisi apa pun.
+          </p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-emoji-smile"></i></span>
+              <span>Mudah Digunakan</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal" style="--reveal-delay:.05s">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-brush"></i></span>
+              <span>Tampilan Modern</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal" style="--reveal-delay:.1s">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+              <span>Informasi Terstruktur</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal" style="--reveal-delay:.15s">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+              <span>Responsive</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-phone"></i></span>
+              <span>Mobile-friendly</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal" style="--reveal-delay:.05s">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-signpost-split"></i></span>
+              <span>Navigasi Sederhana</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal" style="--reveal-delay:.1s">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-lightning-charge"></i></span>
+              <span>Akses Cepat</span>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="advantage-item reveal" style="--reveal-delay:.15s">
+              <span class="a-ic" aria-hidden="true"><i class="bi bi-award"></i></span>
+              <span>Desain Profesional</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STATISTIK
+         ============================================================ -->
+    <section id="statistik" class="section stats-band" aria-labelledby="statistik-title">
+      <div class="container position-relative">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow on-dark">Statistik</span>
+          <h2 id="statistik-title" class="mt-3 mb-3">Dipercaya oleh civitas akademika</h2>
+          <p class="lead">
+            Jumlah pengguna aktif yang memanfaatkan informasi akademik setiap harinya.
+          </p>
+        </div>
+
+        <div class="row g-4 text-center">
+          <div class="col-6 col-lg-3">
+            <div class="stat-item reveal">
+              <i class="bi bi-people s-ic" aria-hidden="true"></i>
+              <span class="s-num"><span data-count="1000">0</span><span>+</span></span>
+              <span class="s-label">Mahasiswa</span>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item reveal" style="--reveal-delay:.08s">
+              <i class="bi bi-person-workspace s-ic" aria-hidden="true"></i>
+              <span class="s-num"><span data-count="50">0</span><span>+</span></span>
+              <span class="s-label">Dosen Aktif</span>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item reveal" style="--reveal-delay:.16s">
+              <i class="bi bi-book s-ic" aria-hidden="true"></i>
+              <span class="s-num"><span data-count="100">0</span><span>+</span></span>
+              <span class="s-label">Mata Kuliah</span>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="stat-item reveal" style="--reveal-delay:.24s">
+              <i class="bi bi-briefcase s-ic" aria-hidden="true"></i>
+              <span class="s-num"><span data-count="20">0</span><span>+</span></span>
+              <span class="s-label">Program Studi</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="stats-footnote">* Angka di atas bersifat demonstrasi.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ
+         ============================================================ -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head text-center mx-auto mb-5">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Pertanyaan yang sering diajukan</h2>
+          <p class="lead">
+            Temukan jawaban atas pertanyaan umum seputar Sistem Informasi Akademik.
+          </p>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                  Apa itu Sistem Informasi Akademik (SIA)?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  SIA adalah platform digital yang memusatkan informasi akademik seperti jadwal,
+                  nilai, mata kuliah, pengumuman, dan kalender akademik dalam satu tempat sehingga
+                  mudah diakses dan dicari oleh seluruh pihak.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                  Informasi apa saja yang tersedia di dalamnya?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Sistem menyediakan informasi jadwal akademik, jadwal perkuliahan, mata kuliah
+                  beserta SKS, data akademik, pengumuman resmi, hingga kalender akademik. Seluruhnya
+                  disusun secara terstruktur agar mudah ditemukan.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                  Bisa diakses lewat smartphone?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Tentu. Tampilan sistem bersifat responsif dan mobile-friendly sehingga dapat
+                  digunakan dengan nyaman melalui smartphone, tablet, maupun komputer tanpa
+                  aplikasi tambahan.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                  Bagaimana cara mendapatkan informasi?
+                </button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Cukup buka sistem melalui peramban (browser) tanpa perlu instalasi. Setelah itu
+                  pilih menu informasi yang dibutuhkan — semuanya tampil langsung tanpa alur yang
+                  rumit.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                  Siapa saja yang dapat menggunakannya?
+                </button>
+              </h3>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Halaman informasi akademik dapat diakses oleh mahasiswa, calon mahasiswa, dosen
+                  dan staf, serta masyarakat umum yang membutuhkan informasi akademik.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                  Apakah informasi diperbarui secara berkala?
+                </button>
+              </h3>
+              <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Ya. Informasi diperbarui secara berkala mengikuti agenda akademik, mencakup
+                  jadwal, pengumuman, dan kalender kegiatan sehingga selalu sesuai dengan kondisi
+                  terkini.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA BAND
+         ============================================================ -->
+    <section id="cta" class="section cta-band text-center" aria-labelledby="cta-title">
+      <div class="container position-relative">
+        <span class="eyebrow on-dark">Mulai Sekarang</span>
+        <h2 id="cta-title" class="mt-3 mb-3">Dapatkan Informasi Akademik dengan Lebih Mudah</h2>
+        <p class="mb-4">
+          Gabung dan akses seluruh informasi akademik yang terpusat, terstruktur, dan selalu
+          terkini dalam satu platform digital.
+        </p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <a href="#fitur" class="btn btn-accent btn-xl">Jelajahi Sistem</a>
+          <a href="#kontak" class="btn btn-ghost-light btn-xl">Hubungi Kami</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="kontak" class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="navbar-brand mb-3" href="#beranda" aria-label="Beranda Sistem Informasi Akademik">
+            <span class="brand-mark" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></span>
+            <span class="brand-text">
+              <strong>Sistem Informasi Akademik</strong>
+              <small>Digital Kampus</small>
+            </span>
+          </a>
+          <p class="mt-3 mb-0" style="max-width: 340px;">
+            Menghadirkan informasi akademik yang terpusat, terstruktur, dan mudah diakses oleh
+            seluruh civitas akademika.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h5>Navigasi</h5>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#fitur">Fitur</a></li>
+            <li><a href="#informasi">Informasi</a></li>
+            <li><a href="#alur">Alur</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h5>Lainnya</h5>
+          <ul class="footer-links">
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#statistik">Statistik</a></li>
+            <li><a href="#manfaat">Manfaat</a></li>
+            <li><a href="#faq">Bantuan</a></li>
+            <li><a href="#cta">Mulai Sekarang</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5>Kontak</h5>
+          <ul class="footer-contact">
+            <li>
+              <i class="bi bi-geo-alt" aria-hidden="true"></i>
+              <span>Jl. Pendidikan Digital No. 123, Jakarta, Indonesia <small>(alamat demonstrasi)</small></span>
+            </li>
+            <li>
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              <a href="mailto:info@siakademik-demo.id">info@siakademik-demo.id</a>
+            </li>
+            <li>
+              <i class="bi bi-telephone" aria-hidden="true"></i>
+              <a href="tel:+6281234567890">+62 812-3456-7890</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Sistem Informasi Akademik. All rights reserved.</span>
+        <span class="demo-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Data kontak dan isi halaman ini bersifat demonstrasi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BACK TO TOP
+       ============================================================ -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Kembali ke atas">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom scripts -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
